@@ -164,6 +164,13 @@ def check_old_columns(columns, objectId):
                 "blazar_stats_robustness_high",
                 "blazar_stats_robustness_low",
                 "blazar_stats_cdf_quantile",
+                "PA",
+                "R1",
+                "R2",
+                "ezin",
+                "z",
+                "regalade_ra",
+                "regalade_dec",
             ]
 
             outside_obtained = [i for i in definition if i not in obtained]
