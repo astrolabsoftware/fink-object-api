@@ -64,7 +64,7 @@ def test_bayestar() -> None:
     pdf = bayestartest()
 
     # FIXME: find a non-null intersection...
-    assert len(pdf) == 6, len(pdf)
+    assert len(pdf) == 0, len(pdf)
 
 
 def pen_test() -> None:

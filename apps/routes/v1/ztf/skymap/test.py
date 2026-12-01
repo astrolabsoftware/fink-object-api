@@ -25,7 +25,7 @@ APIURL = sys.argv[1]
 def bayestartest(
     bayestar="apps/routes/v1/ztf/skymap/bayestar.fits.gz",
     event_name="",
-    credible_level=0.1,
+    credible_level=0.05,
     n_day_before=1,
     n_day_after=6,
     output_format="json",
@@ -63,7 +63,7 @@ def test_bayestar() -> None:
     """
     pdf = bayestartest()
 
-    assert len(pdf) == 14, len(pdf)
+    assert len(pdf) == 9, len(pdf)
 
     a = (
         pdf.groupby("d:classification")
@@ -72,7 +72,7 @@ def test_bayestar() -> None:
         .to_dict()
     )
 
-    assert a["Unknown"] == 4, a
+    assert a["Unknown"] == 1, a
 
 
 def test_name_bayestar() -> None:

@@ -28,8 +28,7 @@ from line_profiler import profile
 
 def get_rid_nan_inf(pdf, col):
     """Remove problematic values"""
-    is_decimal = pdf[col].apply(lambda x: str(x).isdecimal())
-    return pdf[~pd.isna(pdf[col]) * is_decimal]
+    return pdf[~pd.isna(pdf[col])]
 
 
 def get_schema(payload):

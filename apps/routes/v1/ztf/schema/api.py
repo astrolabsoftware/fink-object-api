@@ -337,6 +337,41 @@ class Schema(Resource):
                     "type": "float",
                     "doc": "Superluminous supernovae classification score between 0 and 1. Return -1 if not enough points were available for feature extraction, if the alert is not considered a likely transient, or if the source is less than 30 days old.",
                 },
+                {
+                    "name": "PA",
+                    "type": "float",
+                    "doc": "Position angle of ellipse in deg from REGALADE. See J/A+A/706/A284.",
+                },
+                {
+                    "name": "R1",
+                    "type": "float",
+                    "doc": "Semimajor axis of ellipse in arcsec from REGALADE. See J/A+A/706/A284.",
+                },
+                {
+                    "name": "R2",
+                    "type": "float",
+                    "doc": "Semiminor axis of ellipse in arcsec from REGALADE. See J/A+A/706/A284.",
+                },
+                {
+                    "name": "ezin",
+                    "type": "float",
+                    "doc": "Error on zinput from REGALADE. See J/A+A/706/A284.",
+                },
+                {
+                    "name": "z",
+                    "type": "float",
+                    "doc": "Final recommended redshift from REGALADE. See J/A+A/706/A284.",
+                },
+                {
+                    "name": "regalade_ra",
+                    "type": "float",
+                    "doc": "RA in deg of the closest source from REGALADE. See J/A+A/706/A284.",
+                },
+                {
+                    "name": "regalade_dec",
+                    "type": "float",
+                    "doc": "DEC in deg of the closest source from REGALADE. See J/A+A/706/A284.",
+                },
             ],
         )
 

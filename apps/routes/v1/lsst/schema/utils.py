@@ -270,6 +270,20 @@ def extract_schema(payload: dict) -> Response:
             "fink_science_version": "8.26.0",
         },
         {
+            "name": "xm_milliquas_redshift",
+            "type": "float",
+            "doc": "Redshift from the literature or estimated. See https://vizier.idia.ac.za/viz-bin/VizieR-3?-source=VII/294.",
+            "fink_broker_version": "5.0",
+            "fink_science_version": "8.56.0",
+        },
+        {
+            "name": "xm_milliquas_type",
+            "type": "str",
+            "doc": "Classification of object, and associations. See https://vizier.idia.ac.za/viz-bin/VizieR-3?-source=VII/294.",
+            "fink_broker_version": "5.0",
+            "fink_science_version": "8.56.0",
+        },
+        {
             "name": "clf_cats_class",
             "type": "int",
             "doc": "CATS classifier broad class prediction with the highest probability. -1= not processed, 11=SN-like, 12=Fast (e.g. KN, ulens, Novae, ...), 13=Long (e.g. SLSN, TDE, ...), 21=Periodic (e.g. RRLyrae, EB, ...), 22=Non-periodic (e.g. AGN). See https://arxiv.org/abs/2404.08798",

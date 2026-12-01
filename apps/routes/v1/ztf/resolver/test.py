@@ -169,8 +169,8 @@ def test_simbad_resolver() -> None:
         "jradeg",
         "jdedeg",
         "refPos",
+        "z",
         "MType",
-        "nrefs",
     ]
     for col in cols:
         assert col in pdf.columns, [col, pdf.columns]

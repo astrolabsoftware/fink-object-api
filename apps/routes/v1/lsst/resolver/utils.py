@@ -125,7 +125,7 @@ def resolve_name(payload: dict) -> pd.DataFrame:
             pdf = pd.DataFrame.from_dict(hbase_to_dict(results), orient="index")
         else:
             r = requests.get(
-                f"http://cds.unistra.fr/cgi-bin/nph-sesame/-oxp/~S?{name}",
+                f"https://vizier.idia.ac.za/viz-bin/nph-sesame/-oxp/~S?{name}",
             )
 
             check = pd.read_xml(io.BytesIO(r.content))
