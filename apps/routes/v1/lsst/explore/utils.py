@@ -121,7 +121,7 @@ def extract_object_data(payload: dict, return_raw: bool = False) -> pd.DataFrame
         main_id = "r:diaObjectId"
     oids = client.scan(
         "",
-        f"key:key:{class_}",
+        f"key:key:{class_}_",
         "{},r:midpointMjdTai".format(main_id),
         0,
         False,
